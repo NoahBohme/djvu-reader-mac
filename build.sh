@@ -11,7 +11,7 @@ FW="$APP/Contents/Frameworks"
 rm -rf "$APP"
 mkdir -p "$APP/Contents/MacOS" "$FW" "$APP/Contents/Resources"
 
-swiftc -O -swift-version 5 -target arm64-apple-macos13.0 -module-name DjVuReader \
+swiftc -O -swift-version 5 -target arm64-apple-macos26.0 -module-name DjVuReader \
   -I Sources/CDjVu -Xcc -I"$DJ/include" -L"$DJ/lib" \
   Sources/App/*.swift -o "$BIN"
 

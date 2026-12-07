@@ -23,7 +23,7 @@ The app is not notarized, so on first launch **right-click the app → Open → 
 ```bash
 xattr -dr com.apple.quarantine "/Applications/DjVu Reader.app"
 ```
-Requires macOS 13 or later on Apple Silicon (M1 or newer).
+Requires macOS 26 (Tahoe) or later on Apple Silicon (M1 or newer). For older macOS, build from source on that Mac.
 
 ### Keyboard shortcuts
 | Action | Shortcut |
@@ -65,7 +65,7 @@ Needs the Xcode command line tools (Swift 5.9+).
 ```bash
 xattr -dr com.apple.quarantine "/Applications/DjVu Reader.app"
 ```
-საჭიროა macOS 13 ან უფრო ახალი ვერსია და Apple Silicon (M1 ან უფრო ახალი) პროცესორი.
+საჭიროა macOS 26 (Tahoe) ან უფრო ახალი ვერსია და Apple Silicon (M1 ან უფრო ახალი) პროცესორი. ძველი macOS-ისთვის ააწყვეთ აპლიკაცია წყაროს კოდიდან იმავე კომპიუტერზე.
 
 ### კლავიატურის მალსახმობები
 | მოქმედება | მალსახმობი |
@@ -107,7 +107,7 @@ brew install djvulibre
 ```bash
 xattr -dr com.apple.quarantine "/Applications/DjVu Reader.app"
 ```
-Нужна macOS 13 или новее и процессор Apple Silicon (M1 или новее).
+Нужна macOS 26 (Tahoe) или новее и процессор Apple Silicon (M1 или новее). Для более старых версий macOS соберите приложение из исходников на этом же Mac.
 
 ### Сочетания клавиш
 | Действие | Сочетание |
