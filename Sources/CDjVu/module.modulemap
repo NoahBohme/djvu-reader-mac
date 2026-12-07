@@ -1,0 +1,5 @@
+module CDjVu [system] {
+  header "shim.h"
+  link "djvulibre"
+  export *
+}
